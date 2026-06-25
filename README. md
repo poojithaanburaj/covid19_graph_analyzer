@@ -1,0 +1,21 @@
+# COVID-19 Graph Analyzer
+
+A Python GUI application built using Tkinter, Pandas, and Matplotlib to analyze COVID-19 data.
+
+## Features
+- Country-wise COVID-19 analysis
+- Total Cases Graph
+- Death Cases Graph
+- Vaccination Graph
+- Statistics Summary
+- Export Report to CSV
+- Top 10 Countries Analysis
+
+## Technologies Used
+- Python
+- Tkinter
+- Pandas
+- Matplotlib
+
+## Author
+Poojitha
